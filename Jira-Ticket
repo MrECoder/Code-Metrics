@@ -1,4 +1,14 @@
-Here is the ticket as Jira wiki markup. Paste it into the Description field with the editor in **Text** mode, not Visual. Switch to Visual afterwards to check it.
+Create me the text needed to write an instructive and educational Jira ticket to bring some code quality tools into a Java code base which uses Maven to build artifacts. This will be subject to a GitLab build pipeline at some point so needs to be aligned with that also. I am thinking of bringing in:
+
+Checkstyle
+PMD
+Spotbugs
+Jacoco
+
+Please include some perspective that this might be replaceable with SonarQube if it is available to the project.
+
+
+
 
 ```
 h1. Introduce code quality tooling (Checkstyle, PMD, SpotBugs, JaCoCo) into the Maven build, ready for GitLab CI
