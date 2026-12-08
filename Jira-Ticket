@@ -1,4 +1,4 @@
-Create me the text needed to write an instructive and educational Jira ticket to bring some code quality tools into a Java code base which uses Maven to build artifacts. This will be subject to a GitLab build pipeline at some point so needs to be aligned with that also. I am thinking of bringing in:
+create me the text needed to write an instructive and educational Jira ticket to bring some code quality tools into a Java code base which uses Maven to build artifacts. This will be subject to a GitLab build pipeline at some point so needs to be aligned with that also. I am thinking of bringing in:
 
 Checkstyle
 PMD
